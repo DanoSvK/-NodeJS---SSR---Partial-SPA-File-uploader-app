@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+button a {
+  text-decoration: none;
+}
+
+main {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Open Sans", sans-serif;
+}
+
+a,
+a:visited {
+  color: #69d0ff;
+  text-decoration: underline;
+}
+
+.forms {
+  width: 100%;
+  position: relative;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.sign-in__error {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: rgb(251, 223, 223);
+  color: rgb(183, 46, 42);
+  border-radius: 8px;
+}
+
+.sign-in__error-icon {
+  width: 1.875rem;
+  height: 1.875rem;
+  color: #69d0ff;
+}
+
+input,
+.sign-in__submit {
+  margin-top: 0.3125rem;
+  margin-bottom: 1.25rem;
+  height: 100%;
+  background: none;
+  outline: none;
+  border: none;
+  background-color: #1a1a1e;
+  color: #b6b6be;
+  border: 1px solid #36363b;
+  font-size: 1rem;
+  padding: 0.9375rem 0.625rem;
+}
+
+.sign-in__submit {
+  cursor: pointer;
+  padding: 0.625rem 1.25rem;
+  width: 100%;
+  height: 100%;
+}
+
+.sign-in__submit:hover {
+  cursor: pointer;
+  background-color: #3c3c44;
+}
+
+.label-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.625rem;
+  text-align: right;
+}
+
+.error-msg {
+  color: red;
+}
+
+.sign-in-container {
+  position: relative;
+}
+
+.sign-in-overlay {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #1a1a1e;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.sign-in__loader {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 3.125rem;
+  height: 3.125rem;
+  animation: rotate 1s infinite linear;
+  z-index: 150;
+}
+
+@keyframes rotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@media (min-width: 23.75rem) {
+  .forms {
+    width: 23.75rem;
+  }
+}

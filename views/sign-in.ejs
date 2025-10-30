@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/styles/main.css" />
+    <link rel="stylesheet" href="/assets/styles/header.css" />
+    <link rel="stylesheet" href="/assets/styles/forms.css" />
+    <script defer src="/assets/javascript/signInValidation.js"></script>
+
+    <title><%= title %></title>
+  </head>
+  <body>
+    <header class="header">
+      <h1>FILE UPLOADER</h1>
+      <div class="authentication">
+        <a href="/sign-in" class="sign-in">Sign In</a>
+        <a href="/sign-up" class="sign-up">Sign Up</a>
+      </div>
+    </header>
+    <main>
+      <section class="forms sign-in-container">
+        <form action="/sign-in" method="POST" class="sign-in-form">
+          <h2>Login</h2>
+          <div class="sign-in__error">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="800px"
+              height="800px"
+              viewBox="0 0 24 24"
+              fill="none"
+              class="sign-in__error-icon"
+            >
+              <path
+                d="M18.364 18.364C19.9926 16.7353 21 14.4853 21 12C21 7.02944 16.9706 3 12 3C9.51472 3 7.26472 4.00736 5.63604 5.63604M18.364 18.364C16.7353 19.9926 14.4853 21 12 21C7.02944 21 3 16.9706 3 12C3 9.51472 4.00736 7.26472 5.63604 5.63604M18.364 18.364L5.63604 5.63604"
+                stroke="rgb(229, 57, 53)"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <p>Incorrect email or password</p>
+          </div>
+          <p>Don't have an account yet? <a href="/sign-up">Sign Up</a></p>
+          <label for="username" class="label-flex">
+            <span>Username</span>
+            <span class="error-msg sign-in__username-error"></span>
+          </label>
+          <input
+            type="text"
+            name="username"
+            class="sign-in-username sign-in__username"
+          />
+
+          <label for="password" class="label-flex">
+            <span>Password</span>
+            <span class="error-msg sign-in__password-error"></span>
+          </label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            class="sign-in-password sign-in__password"
+          />
+
+          <button type="submit" class="sign-in__submit">Log in</button>
+        </form>
+        <div class="sign-in-overlay"></div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="sign-in__loader"
+        >
+          <defs>
+            <path
+              id="_265464792__a"
+              d="M4 21A9 9 0 0 0 4 3a1 1 0 1 0 0 2 7 7 0 1 1 0 14 1 1 0 0 0 0 2z"
+            ></path>
+          </defs>
+          <use
+            fill="#fff"
+            fill-rule="nonzero"
+            transform="matrix(-1 0 0 1 16 0)"
+            xlink:href="#_265464792__a"
+          ></use>
+        </svg>
+      </section>
+    </main>
+  </body>
+</html>

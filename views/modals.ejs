@@ -1,0 +1,149 @@
+<div class="overlay"></div>
+
+<div class="loader-wrapper">
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    class="loader"
+  >
+    <defs>
+      <path
+        id="_265464792__a"
+        d="M4 21A9 9 0 0 0 4 3a1 1 0 1 0 0 2 7 7 0 1 1 0 14 1 1 0 0 0 0 2z"
+      ></path>
+    </defs>
+    <use
+      fill="currentColor"
+      fill-rule="nonzero"
+      transform="matrix(-1 0 0 1 16 0)"
+      xlink:href="#_265464792__a"
+    ></use>
+  </svg>
+</div>
+
+<!-- Rename folder modal-->
+<section class="rename-folder-modal">
+  <i class="bi bi-x-lg btn-close top-right"></i>
+  <h3>Rename Folder</h3>
+  <form action="" method="POST" class="rename-folder-form">
+    <label for="rename">New folder name</label>
+    <input type="text" name="rename" />
+    <button type="submit" class="rename-folder-submit">Rename Folder</button>
+  </form>
+</section>
+<!------------------------>
+
+<!-- Folder options modal -->
+<section class="folder-options-modal">
+  <form action="" method="POST" class="folder-options-modal__form">
+    <button class="rename-folder-option">Rename</button>
+    <button type="submit" name="download" value="download">Download</button>
+    <button type="submit" name="delete" value="delete">Delete</button>
+  </form>
+</section>
+<!------------------------->
+
+<!-- Create folder modal -->
+<section class="folder-form">
+  <i class="bi bi-x-lg btn-close top-right"></i>
+  <h3>New Folder</h3>
+  <form action="" method="POST" class="create-folder-form">
+    <label for="name">Name</label>
+    <input type="text" name="folder" />
+    <button type="submit">Create Folder</button>
+  </form>
+</section>
+<!------------------------->
+
+<!-- Upload file modal -->
+<section class="file-form">
+  <i class="bi bi-x-lg btn-close top-right"></i>
+  <h3>Upload a file</h3>
+  <form
+    action=""
+    method="POST"
+    enctype="multipart/form-data"
+    class="upload-file-form"
+  >
+    <label for="file-upload" class="">Choose file</label>
+    <input type="file" name="file" />
+    <button type="submit" class="file-upload-btn">Upload</button>
+  </form>
+</section>
+<!----------------------->
+
+<!-- File info modal -->
+<section class="file-options-modal">
+  <div class="modal-info">
+    <h3>File information</h3>
+    <p>Name: <span class="modal-file-name"></span></p>
+    <p>Type: <span class="modal-file-type"></span></p>
+    <p>Size: <span class="modal-file-size"></span></p>
+    <p>Created at: <span class="modal-file-created_at"></span></p>
+  </div>
+  <form action="" method="POST" class="file-info-form">
+    <div class="modal-buttons">
+      <button
+        type="button"
+        class="modal-btn-close btn-close btn-close__file-modal"
+      >
+        Close
+      </button>
+      <button type="button" class="share">Share</button>
+      <button
+        type="submit"
+        name="delete"
+        value="delete"
+        class="delete-file-btn"
+      >
+        Delete
+      </button>
+      <button type="button" class="download-file-btn">Download</button>
+    </div>
+  </form>
+  <i class="bi bi-x-lg btn-close top-right btn-close__file-modal"></i>
+</section>
+<!------------------------->
+
+<!-- Share file modal -->
+<section class="share-file-modal">
+  <i class="bi bi-x-lg btn-close top-right btn-close__share-file-modal"></i>
+  <h3 class="share-title">Share Public Link</h3>
+  <p class="share-description">
+    Generate a public link to share the selected file
+  </p>
+  <p class="share-expiration-title">expiration</p>
+  <div class="share-expiration-grid">
+    <button data-expiration="60s">1 hour</button>
+    <button data-expiration="4h">4 hours</button>
+    <button data-expiration="1d">1 day</button>
+    <button data-expiration="3d">3 days</button>
+    <button data-expiration="7d">1 week</button>
+  </div>
+  <p class="share-expiration">Links will expire after the specified duration</p>
+  <input type="text" class="share-url-input" />
+  <div class="buttons">
+    <button type="button" class="btn-close__share-file-modal btn-close">
+      Cancel
+    </button>
+    <form action="" method="GET" class="share-link-form">
+      <button
+        type="button"
+        name="share"
+        value="share"
+        class="generate-share-url"
+      >
+        Generate Link
+      </button>
+    </form>
+  </div>
+</section>
+<!---------------------->
+
+<div class="modal-window" style="display: none">
+  <p class="modal-message"></p>
+  <button class="modal-close" style="color: black">Close</button>
+</div>
